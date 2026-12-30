@@ -1,0 +1,23 @@
+name: meerko
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: marketing
+  tags:
+    - marketing
+    - sales
+    - lead-generation
+    - email
+    - remote
+about:
+  title: Meerko
+  description: Find companies and people, find and verify their work emails, send email sequences from your own Gmail, Outlook or IMAP mailbox, and draft answers to replies
+  icon: https://www.google.com/s2/favicons?domain=meerko.ai&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://api.meerko.ai/mcp
+oauth:
+  - provider: meerko
+    secret: meerko.personal_access_token
+    env: MEERKO_PERSONAL_ACCESS_TOKEN
